@@ -1,24 +1,24 @@
-:root:not(.theme-cartoon) :is(.classic-only, .kicker, .shelf-art, .card .more, .card p:not(.modern-only)) { display: none }
+:root.theme-studio :is(.classic-only, .kicker, .shelf-art, .card .more, .card p:not(.modern-only)) { display: none }
 
 /* Keep the heading and the ribbon on the same optical center. */
-:root:not(.theme-cartoon) .hero {
+:root.theme-studio .hero {
   display: grid; grid-template-columns: 46% 54%; align-items: center;
   padding-block: clamp(24px, 3vw, 48px); text-align: left;
 }
-:root:not(.theme-cartoon) .hero h1 {
+:root.theme-studio .hero h1 {
   font-size: clamp(56px, 7.6vw, 108px); line-height: 1; letter-spacing: -.052em; word-spacing: .025em;
   margin: 0 0 22px -.052em;
 }
-:root:not(.theme-cartoon) h1 > span { display: block }
-:root:not(.theme-cartoon) h1 span span { color: var(--ios-blue) }
-:root:not(.theme-cartoon) .hero p {
+:root.theme-studio h1 > span { display: block }
+:root.theme-studio h1 span span { color: var(--ios-blue) }
+:root.theme-studio .hero p {
   margin: 0; max-width: 22em; font-size: clamp(17px, 1.8vw, 24px); line-height: 1.42;
   letter-spacing: -.028em; color: var(--fg);
 }
-:root:not(.theme-cartoon) .hero-actions { justify-content: start; gap: clamp(18px, 2.5vw, 38px) }
-:root:not(.theme-cartoon) .hero-actions a { font-size: 16px; font-weight: 500; letter-spacing: -.02em }
-:root:not(.theme-cartoon) .hero-actions a:not(.btn) { color: var(--ink) }
-:root:not(.theme-cartoon) .hero-actions a:not(.btn):hover { color: var(--ios-blue); text-decoration: none }
+:root.theme-studio .hero-actions { justify-content: start; gap: clamp(18px, 2.5vw, 38px) }
+:root.theme-studio .hero-actions a { font-size: 16px; font-weight: 500; letter-spacing: -.02em }
+:root.theme-studio .hero-actions a:not(.btn) { color: var(--ink) }
+:root.theme-studio .hero-actions a:not(.btn):hover { color: var(--ios-blue); text-decoration: none }
 .hero-actions span { display: inline-block; margin-left: 5px }
 .hero-art { position: relative; user-select: none; touch-action: pan-y pinch-zoom }
 .hero-art img, .hero-art canvas { display: block; width: 100%; height: auto }
@@ -26,48 +26,48 @@
 .hero-art:has(canvas) img { visibility: hidden }
 
 /* Service index */
-:root:not(.theme-cartoon) section {
+:root.theme-studio section {
   margin: 0; padding: clamp(32px, 4vw, 64px) 0; border-radius: 0; box-shadow: none;
   border-top: 1px solid var(--line); scroll-margin-top: var(--bar);
 }
-:root:not(.theme-cartoon) h2 { font-size: clamp(29px, 3vw, 44px); letter-spacing: -.04em }
-:root:not(.theme-cartoon) #services { padding-top: clamp(24px, 2.7vw, 40px) }
-:root:not(.theme-cartoon) .cards { grid-template-columns: repeat(3, 1fr); gap: 0; margin-top: 20px }
-:root:not(.theme-cartoon) a.card {
+:root.theme-studio h2 { font-size: clamp(29px, 3vw, 44px); letter-spacing: -.04em }
+:root.theme-studio #services { padding-top: clamp(24px, 2.7vw, 40px) }
+:root.theme-studio .cards { grid-template-columns: repeat(3, 1fr); gap: 0; margin-top: 20px }
+:root.theme-studio a.card {
   position: relative; display: grid; grid-template-columns: clamp(38px, 4vw, 54px) 1fr;
   column-gap: clamp(14px, 2vw, 30px); align-content: start;
   padding: 26px clamp(34px, 3vw, 48px) 26px clamp(15px, 2.2vw, 36px);
   border-radius: 0; background: white;
 }
-:root:not(.theme-cartoon) .card:nth-child(3n+1) { padding-left: 0 }
-:root:not(.theme-cartoon) .card:not(:nth-child(3n+1)) { border-left: 1px solid var(--line) }
-:root:not(.theme-cartoon) .card:nth-child(n+4) { border-top: 1px solid var(--line) }
+:root.theme-studio .card:nth-child(3n+1) { padding-left: 0 }
+:root.theme-studio .card:not(:nth-child(3n+1)) { border-left: 1px solid var(--line) }
+:root.theme-studio .card:nth-child(n+4) { border-top: 1px solid var(--line) }
 .card svg {
   width: 100%; grid-row: span 2; fill: none; stroke: var(--ios-blue);
   stroke-width: 1.8; stroke-linejoin: round; stroke-linecap: round; margin-top: 3px;
 }
-:root:not(.theme-cartoon) .card::after {
+:root.theme-studio .card::after {
   content: "↗" / ""; position: absolute; right: 5%; top: 22px; color: var(--ios-blue); font-size: 21px;
 }
-:root:not(.theme-cartoon) .card h3 { font-size: clamp(18px, 1.75vw, 24px); letter-spacing: -.04em; line-height: 1.25 }
-:root:not(.theme-cartoon) .card p { color: var(--fg); line-height: 1.45; max-width: 26ch }
-:root:not(.theme-cartoon) .card:is(:hover, :focus-visible) h3 { color: var(--ios-blue) }
+:root.theme-studio .card h3 { font-size: clamp(18px, 1.75vw, 24px); letter-spacing: -.04em; line-height: 1.25 }
+:root.theme-studio .card p { color: var(--fg); line-height: 1.45; max-width: 26ch }
+:root.theme-studio .card:is(:hover, :focus-visible) h3 { color: var(--ios-blue) }
 
 /* The project panels use the same content and destinations as Cartoon. */
-:root:not(.theme-cartoon) .projects section {
+:root.theme-studio .projects section {
   margin-bottom: 24px; border: none; border-radius: 24px; overflow: clip;
   padding: clamp(30px, 5vw, 80px); background: #edf1ff;
 }
-:root:not(.theme-cartoon) .shelf { grid-template-columns: 1.15fr 1fr; min-height: clamp(320px, 30vw, 440px); gap: 6% }
-:root:not(.theme-cartoon) .shelf h2 { font-size: clamp(40px, 5vw, 72px); margin-bottom: 20px }
-:root:not(.theme-cartoon) .shelf p { max-width: 50ch; line-height: 1.65; margin-bottom: 0 }
-:root:not(.theme-cartoon) .shelf .btn::after { content: "  ↗" / "" }
-:root:not(.theme-cartoon) #ai-lab { background: radial-gradient(circle at 75% 50%, #263686, #101633 48%, #0a0e24) }
-:root:not(.theme-cartoon) #apps { background: #10141c }
-:root:not(.theme-cartoon) :is(#ai-lab, #apps) :is(h2, p, a:not(.btn)) { color: white }
-:root:not(.theme-cartoon) #apps p a { text-decoration: underline; text-underline-offset: 4px }
-:root:not(.theme-cartoon) :is(#apps, #ai-lab) .btn { background: white; color: var(--ink) }
-:root:not(.theme-cartoon) :is(#apps, #ai-lab) .btn:hover { background: #dce4ff }
+:root.theme-studio .shelf { grid-template-columns: 1.15fr 1fr; min-height: clamp(320px, 30vw, 440px); gap: 6% }
+:root.theme-studio .shelf h2 { font-size: clamp(40px, 5vw, 72px); margin-bottom: 20px }
+:root.theme-studio .shelf p { max-width: 50ch; line-height: 1.65; margin-bottom: 0 }
+:root.theme-studio .shelf .btn::after { content: "  ↗" / "" }
+:root.theme-studio #ai-lab { background: radial-gradient(circle at 75% 50%, #263686, #101633 48%, #0a0e24) }
+:root.theme-studio #apps { background: #10141c }
+:root.theme-studio :is(#ai-lab, #apps) :is(h2, p, a:not(.btn)) { color: white }
+:root.theme-studio #apps p a { text-decoration: underline; text-underline-offset: 4px }
+:root.theme-studio :is(#apps, #ai-lab) .btn { background: white; color: var(--ink) }
+:root.theme-studio :is(#apps, #ai-lab) .btn:hover { background: #dce4ff }
 .project-art { justify-self: center; width: 100%; max-width: 480px }
 #ai-lab svg { transform: rotate(-12deg); mask-image: radial-gradient(ellipse, black 47%, transparent 73%) }
 .layers { display: grid; place-items: center; aspect-ratio: 1.2 }
@@ -85,44 +85,44 @@
 .phones img { width: 45%; height: auto; border: 5px solid #323745; border-radius: 12% / 6%; box-shadow: 0 20px 48px #0006 }
 .phones img:first-child { transform: translateY(8%) }
 .phones img:last-child { transform: translateY(-8%) }
-:root:not(.theme-cartoon) #webapps { background: #e5f7f5 }
+:root.theme-studio #webapps { background: #e5f7f5 }
 .editor { background: #102024; color: #90f4d1; border-radius: 16px; box-shadow: 0 24px 48px #164f5430; transform: rotate(-4deg); max-width: 390px }
 .editor div { padding: 14px 22px; border-bottom: 1px solid #ffffff29; color: white; font-size: 14px }
 .editor pre { padding: 20px; margin: 0; font: clamp(12px, 1.3vw, 18px)/1.65 monospace }
-:root:not(.theme-cartoon) #catcut { background: #fff0e2 }
-:root:not(.theme-cartoon) .shelf-logo { margin: auto; width: 65%; max-width: 280px; height: auto; border: none; border-radius: 22%; transform: rotate(9deg); box-shadow: 0 24px 60px #81422030 }
-:root:not(.theme-cartoon) :is(#about, #contact) { display: grid; grid-template-columns: 1fr 2fr; margin-top: 40px }
-:root:not(.theme-cartoon) :is(#about, #contact) p { font-size: clamp(18px, 2vw, 26px); letter-spacing: -.03em; grid-column: 2; margin: 0 }
-:root:not(.theme-cartoon) #contact a { font-size: clamp(21px, 4vw, 56px); letter-spacing: -.05em }
+:root.theme-studio #catcut { background: #fff0e2 }
+:root.theme-studio .shelf-logo { margin: auto; width: 65%; max-width: 280px; height: auto; border: none; border-radius: 22%; transform: rotate(9deg); box-shadow: 0 24px 60px #81422030 }
+:root.theme-studio :is(#about, #contact) { display: grid; grid-template-columns: 1fr 2fr; margin-top: 40px }
+:root.theme-studio :is(#about, #contact) p { font-size: clamp(18px, 2vw, 26px); letter-spacing: -.03em; grid-column: 2; margin: 0 }
+:root.theme-studio #contact a { font-size: clamp(21px, 4vw, 56px); letter-spacing: -.05em }
 
 @media (max-width: 960px) {
-  :root:not(.theme-cartoon) .hero-actions a { font-size: 14px }
-  :root:not(.theme-cartoon) .hero-actions .btn { padding: 14px }
-  :root:not(.theme-cartoon) .hero { grid-template-columns: 49% 51%; padding-block: 44px }
-  :root:not(.theme-cartoon) .cards { grid-template-columns: repeat(2, 1fr) }
-  :root:not(.theme-cartoon) a.card:nth-child(n) { border-left: none; padding-left: 0 }
-  :root:not(.theme-cartoon) a.card:nth-child(even) { padding-left: 24px; border-left: 1px solid var(--line) }
-  :root:not(.theme-cartoon) a.card:nth-child(n+3) { border-top: 1px solid var(--line) }
+  :root.theme-studio .hero-actions a { font-size: 14px }
+  :root.theme-studio .hero-actions .btn { padding: 14px }
+  :root.theme-studio .hero { grid-template-columns: 49% 51%; padding-block: 44px }
+  :root.theme-studio .cards { grid-template-columns: repeat(2, 1fr) }
+  :root.theme-studio a.card:nth-child(n) { border-left: none; padding-left: 0 }
+  :root.theme-studio a.card:nth-child(even) { padding-left: 24px; border-left: 1px solid var(--line) }
+  :root.theme-studio a.card:nth-child(n+3) { border-top: 1px solid var(--line) }
 }
 @media (max-width: 720px) {
-  :root:not(.theme-cartoon) .hero { grid-template-columns: 1fr; gap: 22px; padding-block: 40px 16px }
-  :root:not(.theme-cartoon) .hero h1 { font-size: clamp(52px, 16vw, 78px); margin-bottom: 16px }
-  :root:not(.theme-cartoon) .hero p { font-size: 18px }
-  :root:not(.theme-cartoon) .hero-actions { margin-top: 22px; gap: 14px }
-  :root:not(.theme-cartoon) .hero-actions .btn { padding-inline: 12px }
+  :root.theme-studio .hero { grid-template-columns: 1fr; gap: 22px; padding-block: 40px 16px }
+  :root.theme-studio .hero h1 { font-size: clamp(52px, 16vw, 78px); margin-bottom: 16px }
+  :root.theme-studio .hero p { font-size: 18px }
+  :root.theme-studio .hero-actions { margin-top: 22px; gap: 14px }
+  :root.theme-studio .hero-actions .btn { padding-inline: 12px }
   .hero-actions span { margin-left: 1px }
   .hero-art { width: min(100%, 400px); justify-self: center }
-  :root:not(.theme-cartoon) .cards { grid-template-columns: 1fr; margin-top: 6px }
-  :root:not(.theme-cartoon) a.card:nth-child(n) { border: none; padding: 20px 26px 20px 0; gap: 0 18px }
-  :root:not(.theme-cartoon) a.card + a.card { border-top: 1px solid var(--line) }
-  :root:not(.theme-cartoon) .card::after { top: 16px; right: 0 }
-  :root:not(.theme-cartoon) .card p { max-width: none }
-  :root:not(.theme-cartoon) .projects section { padding: 32px 6vw; border-radius: 18px; margin-bottom: 16px }
-  :root:not(.theme-cartoon) .shelf { grid-template-columns: 100%; gap: 32px; font-size: 16px }
+  :root.theme-studio .cards { grid-template-columns: 1fr; margin-top: 6px }
+  :root.theme-studio a.card:nth-child(n) { border: none; padding: 20px 26px 20px 0; gap: 0 18px }
+  :root.theme-studio a.card + a.card { border-top: 1px solid var(--line) }
+  :root.theme-studio .card::after { top: 16px; right: 0 }
+  :root.theme-studio .card p { max-width: none }
+  :root.theme-studio .projects section { padding: 32px 6vw; border-radius: 18px; margin-bottom: 16px }
+  :root.theme-studio .shelf { grid-template-columns: 100%; gap: 32px; font-size: 16px }
   .project-art { max-width: 310px }
   .editor pre { font-size: clamp(10px, 3.2vw, 14px); padding: 14px }
-  :root:not(.theme-cartoon) :is(#about, #contact) { display: block; margin-top: 0 }
-  :root:not(.theme-cartoon) footer { margin: 0 }
+  :root.theme-studio :is(#about, #contact) { display: block; margin-top: 0 }
+  :root.theme-studio footer { margin: 0 }
 }
 
 @keyframes home-in {
@@ -140,9 +140,9 @@
 @keyframes art-shift { from { translate: 0 9% } to { translate: 0 -9% } }
 
 @media (prefers-reduced-motion: no-preference) {
-  :root:not(.theme-cartoon) .hero-copy > * { animation: home-in .6s cubic-bezier(.2,.7,.2,1) backwards }
-  :root:not(.theme-cartoon) .hero-copy p.modern-only { animation-delay: .08s }
-  :root:not(.theme-cartoon) .hero-copy .hero-actions { animation-delay: .16s }
+  :root.theme-studio .hero-copy > * { animation: home-in .6s cubic-bezier(.2,.7,.2,1) backwards }
+  :root.theme-studio .hero-copy p.modern-only { animation-delay: .08s }
+  :root.theme-studio .hero-copy .hero-actions { animation-delay: .16s }
   .hero-actions span, .card svg, .card::after, .layers i { transition: transform .35s ease }
   .hero-actions.modern-only .btn:hover span { transform: translateY(3px) }
   .hero-actions.modern-only a:not(.btn):hover span, .card:hover::after { transform: translate(3px,-3px) }
@@ -150,19 +150,19 @@
   .next-stone { animation: board-pulse 2.4s ease-in-out infinite }
   #solutions:hover .layers i:first-child { transform: translateY(43%) scaleY(.57) rotate(45deg) }
   #solutions:hover .layers i:last-child { transform: translateY(-43%) scaleY(.57) rotate(45deg) }
-  :root:not(.theme-cartoon) .projects .entered { animation: panel-in .7s ease-out }
+  :root.theme-studio .projects .entered { animation: panel-in .7s ease-out }
 
   @supports (animation-timeline: view()) {
-    :root:not(.theme-cartoon) .hero { view-timeline: --intro }
-    :root:not(.theme-cartoon) .hero-art {
+    :root.theme-studio .hero { view-timeline: --intro }
+    :root.theme-studio .hero-art {
       animation: hero-away linear both; animation-timeline: --intro; animation-range: exit 0% exit 95%;
     }
-    :root:not(.theme-cartoon) .projects section {
+    :root.theme-studio .projects section {
       animation: panel-in ease-out both, panel-away linear forwards;
       animation-timeline: view(), view();
       animation-range: entry 0% entry 55%, exit 28% exit 100%;
     }
-    :root:not(.theme-cartoon) :is(.project-art, .cut-art) {
+    :root.theme-studio :is(.project-art, .cut-art) {
       animation: art-shift linear both; animation-timeline: view(); animation-range: cover;
     }
   }

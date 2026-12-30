@@ -43,7 +43,7 @@
   }
 
   function ripple(event) {
-    if (!ctx || reduced.matches || !image.naturalWidth || root.classList.contains('theme-cartoon')) return;
+    if (!ctx || reduced.matches || !image.naturalWidth || !root.classList.contains('theme-studio')) return;
     const rect = art.getBoundingClientRect();
     const now = performance.now();
     if (canvas.isConnected && now - start < 420) return;

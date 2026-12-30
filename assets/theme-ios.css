@@ -1,4 +1,4 @@
-/* Modern theme (default). site.css holds the cartoon theme, which shows when <html> has .theme-cartoon. */
+/* Modern theme. Studio uses studio.css on top of this, and Cartoon uses site.css. */
 :root:not(.theme-cartoon){
   --ios-bg:#f5f5f7;
   --ios-card:#ffffff;
