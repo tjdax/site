@@ -1,0 +1,234 @@
+/* Shared Modern layout and navigation. */
+.menu-toggle, .theme-cartoon .modern-only, .theme-cartoon .card svg { display: none }
+:root:not(.theme-cartoon) {
+  --ios-bg: #fff;
+  --ink: #0d101b;
+  --fg: #333949;
+  --ios-blue: #243ff2;
+  --ios-blue-hover: #122bbf;
+  --ios-link: var(--ios-blue);
+  --line: #e1e4ec;
+  --bar: 78px;
+  --gutter: clamp(24px, 5vw, 80px);
+}
+:root:not(.theme-cartoon) .wrap { max-width: 1400px; padding-inline: var(--gutter) }
+:root:not(.theme-cartoon) header { background: rgb(255 255 255 / 90%); border-color: var(--line); z-index: 5 }
+:root:not(.theme-cartoon) .nav { height: var(--bar); align-items: center; flex-wrap: nowrap; padding-block: 0 }
+:root:not(.theme-cartoon) .logo { font-size: 26px; font-weight: 700; letter-spacing: -.04em }
+:root:not(.theme-cartoon) .logo::before { width: 42px; height: 42px }
+:root:not(.theme-cartoon) .nav nav { align-items: center; gap: clamp(16px, 2.5vw, 44px) }
+:root:not(.theme-cartoon) .nav nav a { font-weight: 500; opacity: 1; letter-spacing: -.02em }
+:root:not(.theme-cartoon) .nav nav a:is(:hover, [aria-current]) { color: var(--ios-blue) }
+:root:not(.theme-cartoon) .nav nav a:last-child {
+  color: white; background: var(--ink); padding: 10px 18px; border-radius: 7px;
+}
+:root:not(.theme-cartoon) .nav nav a:last-child:hover { background: var(--ios-blue) }
+:root:not(.theme-cartoon) .nav nav a:last-child::after { content: " ↗" / "" }
+:root:not(.theme-cartoon) .btn { border-radius: 8px; padding: 15px 21px; font-size: 16px }
+
+/* Section and product mastheads */
+:root:not(.theme-cartoon) .inner .hero {
+  display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+  gap: 4%; align-items: center; padding-block: clamp(32px, 4vw, 64px); text-align: left;
+}
+:root:not(.theme-cartoon) .inner .hero h1 {
+  font-size: clamp(48px, 6.4vw, 94px); line-height: 1.03; letter-spacing: -.055em;
+  text-wrap: balance; overflow-wrap: anywhere; margin: 0 0 20px -.045em;
+}
+:root:not(.theme-cartoon) .inner .hero h1::after { content: "." / ""; color: var(--ios-blue) }
+:root:not(.theme-cartoon) .inner .hero p {
+  margin: 0; font-size: clamp(18px, 1.6vw, 23px); max-width: 38em;
+  line-height: 1.5; color: var(--fg); letter-spacing: -.023em;
+}
+:root:not(.theme-cartoon) .inner .hero .crumb {
+  color: #5a647b; font-size: 15px; margin-bottom: 22px; letter-spacing: -.01em;
+}
+:root:not(.theme-cartoon) .inner .kicker {
+  padding: 0; margin-bottom: 16px; color: var(--ios-blue); background: none; font-weight: 600; font-size: 15px;
+}
+:root:not(.theme-cartoon) .inner.detail .hero h1 { font-size: clamp(40px, 5vw, 72px) }
+:root:not(.theme-cartoon) .inner.detail .hero p:not(.crumb) { font-size: clamp(17px, 1.45vw, 20px) }
+:root:not(.theme-cartoon) .inner .hero .btn { margin-top: 24px }
+.mast-art {
+  display: flex; justify-content: center; align-items: center; justify-self: center;
+  width: 100%; max-width: 460px; position: relative;
+}
+.mast-art svg { display: block; width: 100%; aspect-ratio: 44/30; filter: drop-shadow(0 14px 14px #1734a212) }
+.detail .mast-art svg { max-width: 345px }
+.area-catcut .mast-art, .area-apps .mast-art { padding: 12px 0; gap: 5% }
+.area-catcut .mast-art img { width: 56%; border-radius: 23%; transform: rotate(9deg); box-shadow: 0 22px 45px #834a2130 }
+:root:not(.theme-cartoon) .area-catcut section > .shelf-logo { display: none }
+.area-apps .mast-art::before {
+  content: ""; position: absolute; inset: 5% 0; background: radial-gradient(ellipse closest-side, #bfcfff, transparent);
+}
+.area-apps .mast-art img {
+  position: relative; width: 35%; border-radius: 12% / 6%; border: 4px solid #15192a;
+  transform: translateY(5%) rotate(-8deg); box-shadow: 0 24px 44px #15277835;
+}
+.area-apps .mast-art img:last-child { transform: translateY(-5%) rotate(8deg) }
+.area-apps.detail .mast-art img { width: 41%; transform: rotate(6deg) }
+
+/* Directory lists, feature grids and reading pages */
+:root:not(.theme-cartoon) .inner section {
+  margin: 0; padding: clamp(28px, 3.3vw, 50px) 0; border-top: 1px solid var(--line);
+  border-radius: 0; box-shadow: none; scroll-margin-top: calc(var(--bar) + 12px);
+}
+:root:not(.theme-cartoon) .inner section > h2 {
+  font-size: clamp(27px, 2.7vw, 40px); letter-spacing: -.042em; margin-bottom: 18px;
+}
+:root:not(.theme-cartoon) .inner section:not(.tool) > p { font-size: 18px; line-height: 1.65; max-width: 70ch }
+:root:not(.theme-cartoon) .inner :is(.card, .app, .tool-card) { min-width: 0; overflow-wrap: anywhere }
+:root:not(.theme-cartoon) .inner .cards {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 270px), 1fr)); gap: 16px;
+}
+:root:not(.theme-cartoon) .inner .card {
+  padding: 26px; background: #f5f7fe; border-radius: 14px; border: 1px solid #e7ebfa;
+}
+:root:not(.theme-cartoon) .inner .card h3 { font-size: 20px; letter-spacing: -.03em; margin-bottom: 10px }
+:root:not(.theme-cartoon) .inner .card p { color: #414b60; font-size: 16px; line-height: 1.55 }
+:root:not(.theme-cartoon) .inner .card .more { margin-top: 20px }
+:root:not(.theme-cartoon) .inner :is(.tools, .catalog) {
+  grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin-top: 24px;
+}
+:root:not(.theme-cartoon) .inner :is(a.tool-card, a.app) {
+  border: 1px solid var(--line); border-radius: 16px; background: white; position: relative;
+  align-items: center; gap: 22px; padding: 24px 48px 24px 24px;
+}
+:root:not(.theme-cartoon) .inner a.tool-card { grid-template-columns: 56px minmax(0, 1fr) }
+:root:not(.theme-cartoon) .inner .tool-card .tool-icon {
+  width: 56px; height: 56px; font-size: 21px; border-radius: 14px;
+  color: var(--ios-blue); background: #edf1ff; box-shadow: none; letter-spacing: -.04em;
+}
+:root:not(.theme-cartoon) .inner .tool-card .tool-icon.sm { font-size: 16px }
+:root:not(.theme-cartoon) .inner :is(a.tool-card, a.app)::after {
+  content: "↗" / ""; color: var(--ios-blue); font-size: 21px; position: absolute; right: 20px; top: 20px;
+}
+:root:not(.theme-cartoon) .inner :is(a.tool-card b, a.app h2) { font-size: 21px; letter-spacing: -.035em; margin-bottom: 5px }
+:root:not(.theme-cartoon) .inner :is(a.tool-card > span:last-child > span, a.app p) {
+  display: block; color: #4b556b; font-size: 15px; line-height: 1.5;
+}
+:root:not(.theme-cartoon) .inner a.app { grid-template-columns: 84px minmax(0, 1fr) }
+:root:not(.theme-cartoon) .inner a.app img { width: 100%; height: auto; border-radius: 10px }
+:root:not(.theme-cartoon) .inner a.app .more { margin-top: 12px; font-size: 14px }
+:root:not(.theme-cartoon) .inner :is(a.tool-card, a.app, a.card):is(:hover, :focus-visible) {
+  color: var(--ios-blue); border-color: #91a4ff; background: #f8faff;
+}
+:root:not(.theme-cartoon) .inner a.app:hover h2 { color: var(--ios-blue) }
+:root:not(.theme-cartoon) .inner .shots { gap: clamp(12px, 2.6vw, 36px); margin-top: 28px }
+:root:not(.theme-cartoon) .inner .shots img { border-radius: 16px; box-shadow: 0 10px 28px #12235018, 0 0 0 1px #1424691c }
+@media (min-width: 641px) {
+  :root:not(.theme-cartoon) .inner .shots { grid-template-columns: repeat(auto-fit, minmax(0, 1fr)) }
+  :root:not(.theme-cartoon) .inner .shots figure { max-width: 310px; justify-self: center }
+}
+:root:not(.theme-cartoon) .area-ai-lab section:not(:has(.cards)) { display: grid; grid-template-columns: 30% 1fr; column-gap: 5% }
+:root:not(.theme-cartoon) .area-ai-lab section > :not(h2) { grid-column: 2; min-width: 0; overflow-wrap: anywhere }
+:root:not(.theme-cartoon) .area-ai-lab section > h2 { grid-area: 1 / 1; overflow-wrap: anywhere }
+
+/* Functional screens keep their controls, semantic colours and native focus states. */
+:root:not(.theme-cartoon) .area-webapps.detail .hero { display: block; padding-block: 32px }
+:root:not(.theme-cartoon) .area-webapps.detail .hero h1 { font-size: clamp(34px, 4vw, 54px); margin-bottom: 12px }
+:root:not(.theme-cartoon) .area-webapps.detail .hero .crumb { margin-bottom: 14px }
+:root:not(.theme-cartoon) .area-webapps.detail .hero p { max-width: 52em }
+:root:not(.theme-cartoon) .area-webapps.detail main .wrap:not(.wide) { max-width: 1200px }
+:root:not(.theme-cartoon) .area-webapps .wrap.wide { max-width: 1600px; padding-inline: min(var(--gutter), 36px) }
+:root:not(.theme-cartoon) .area-webapps section.tool {
+  border: 1px solid var(--line); border-radius: 18px; padding: clamp(18px, 3vw, 36px);
+  margin-bottom: 40px; box-shadow: 0 12px 42px #1223500a;
+}
+:root:not(.theme-cartoon) .inner .tool :is(.field, .check) { min-width: 0; max-width: 100%; overflow-wrap: anywhere }
+:root:not(.theme-cartoon) .inner .tool :is(input, select, textarea) { min-width: 0; max-width: 100% }
+:root:not(.theme-cartoon) .inner .tool .btn { min-height: 40px; padding-inline: 16px }
+:root:not(.theme-cartoon) .inner .btn.alt:not(:hover, [aria-current], [aria-pressed="true"]) { box-shadow: inset 0 0 0 1px #c6d0f8 }
+:root:not(.theme-cartoon) .inner .gov-nav .btn { padding: 12px 18px; font-size: 16px }
+:root:not(.theme-cartoon) .inner .bench-runs .btn { padding: 10px 14px; font-size: 14px }
+:root:not(.theme-cartoon) .inner .gov-panel { max-width: 950px; overflow-wrap: anywhere }
+:root:not(.theme-cartoon) .inner .gov-panel h3 { font-size: 23px; letter-spacing: -.035em; margin-block: 32px 12px }
+:root:not(.theme-cartoon) .inner .gov-panel :is(p, li) { line-height: 1.65 }
+:root:not(.theme-cartoon) .inner .gov-panel :is(.bench-item, .quiz-q) { padding: 20px; margin-bottom: 18px; min-width: 0 }
+
+@media (max-width: 860px) {
+  :root:not(.theme-cartoon) .inner :is(.tools, .catalog) { grid-template-columns: 1fr }
+  :root:not(.theme-cartoon) .area-ai-lab section:not(:has(.cards)) { display: block }
+}
+@media (max-width: 720px) {
+  :root:not(.theme-cartoon) .inner .hero { grid-template-columns: minmax(0, 1fr); gap: 24px }
+  :root:not(.theme-cartoon) .inner .hero h1 { font-size: clamp(38px, 10vw, 56px) }
+  .inner .mast-art { max-width: 265px }
+  .inner.detail:not(.area-apps) .mast-art { display: none }
+  .area-apps.detail .mast-art img { width: 52% }
+  :root:not(.theme-cartoon) .inner :is(.tools, .catalog, .cards) { gap: 12px; margin-top: 16px }
+  :root:not(.theme-cartoon) .inner :is(a.tool-card, a.app) { padding: 18px 28px 18px 14px; gap: 14px; align-items: start }
+  :root:not(.theme-cartoon) .inner :is(a.tool-card, a.app)::after { top: 12px; right: 10px; font-size: 18px }
+  :root:not(.theme-cartoon) .inner :is(a.tool-card b, a.app h2) { font-size: 18px }
+  :root:not(.theme-cartoon) .inner a.tool-card { grid-template-columns: 42px minmax(0, 1fr) }
+  :root:not(.theme-cartoon) .inner .tool-card .tool-icon { width: 42px; height: 42px; font-size: 17px; border-radius: 11px }
+  :root:not(.theme-cartoon) .inner .tool-card .tool-icon.sm { font-size: 13px }
+  :root:not(.theme-cartoon) .inner a.app { grid-template-columns: 62px minmax(0, 1fr) }
+  :root:not(.theme-cartoon) .inner .gov-nav .btn { padding: 11px; font-size: 14px }
+  :root:not(.theme-cartoon) .inner .card { padding: 20px }
+  :root:not(.theme-cartoon) .inner .tool .btn { padding-inline: 12px }
+}
+
+@media (max-width: 960px) {
+  :root:not(.theme-cartoon) { --bar: 66px; --gutter: 4vw }
+  :root:not(.theme-cartoon) .nav nav { gap: 12px }
+  :root:not(.theme-cartoon) .nav nav a { font-size: 13px }
+}
+@media (max-width: 860px) {
+  :root:not(.theme-cartoon) .nav { flex-wrap: wrap; height: auto; min-height: var(--bar) }
+  :root:not(.theme-cartoon) .nav nav { width: 100%; justify-content: start; padding-bottom: 16px }
+  :root.menu-ready:not(.theme-cartoon) .menu-toggle {
+    display: inline-flex; align-items: center; gap: 10px; font: 500 15px var(--ios-font);
+    background: transparent; border: none; color: var(--ink); padding: 12px 0 12px 12px; cursor: pointer;
+  }
+  .menu-toggle::after { content: ""; width: 20px; height: 6px; border-block: 2px solid }
+  .menu-toggle[aria-expanded="true"]::after { transform: rotate(-45deg) }
+  :root.menu-ready:not(.theme-cartoon) .nav nav {
+    position: absolute; top: 100%; left: 0; padding: 12px var(--gutter) 24px;
+    display: grid; grid-template-columns: 1fr 1fr; gap: 4px;
+    background: white; box-shadow: 0 16px 20px #14287614; overflow: auto; max-height: calc(100dvh - var(--bar));
+  }
+  :root.menu-ready:not(.theme-cartoon) .menu-toggle[aria-expanded="false"] + nav { display: none }
+  :root.menu-ready:not(.theme-cartoon) .nav nav a { padding: 12px; font-size: 15px }
+}
+@media (max-width: 720px) {
+  :root:not(.theme-cartoon) { --gutter: max(19px, 6vw) }
+  :root:not(.theme-cartoon) .logo { font-size: 22px }
+  :root:not(.theme-cartoon) .logo::before { width: 36px; height: 36px }
+}
+
+@keyframes mark-wave {
+  30% { transform: rotate(-12deg) scale(1.12) skewX(-12deg) }
+  60% { transform: rotate(7deg) scale(1.06) skewX(10deg) }
+  85% { transform: rotate(-4deg) }
+}
+@keyframes read-progress { from { transform: scaleX(0) } to { transform: scaleX(1) } }
+@keyframes studio-enter { from { opacity: .15; translate: 0 22px } }
+@keyframes studio-drift { from { translate: 0 8px } to { translate: 0 -30px } }
+@keyframes studio-ring { from { scale: .6; opacity: .75 } to { scale: 1.7; opacity: 0 } }
+@media (prefers-reduced-motion: no-preference) {
+  :root:not(.theme-cartoon) .logo { position: relative }
+  :root:not(.theme-cartoon) .logo:hover::after {
+    content: ""; position: absolute; height: 100%; aspect-ratio: 1; border-radius: 50%;
+    border: 1px solid #6589ff; pointer-events: none; animation: studio-ring .65s ease-out both;
+  }
+  :root:not(.theme-cartoon) .logo:hover::before { animation: mark-wave .65s ease-out }
+  :root:not(.theme-cartoon) .inner .hero { animation: studio-enter .5s ease-out }
+  :root:not(.theme-cartoon) .inner :is(.tool-icon, .app img, .mast-art > *, .shots img) { transition: scale .32s ease }
+  :root:not(.theme-cartoon) .inner :is(.tool-card:hover .tool-icon, .app:hover img, .mast-art:hover > *, .shots img:hover) { scale: 1.04 }
+  @supports (animation-timeline: view()) {
+    :root:not(.theme-cartoon) .inner .mast-art {
+      animation: studio-drift linear both; animation-timeline: view(); animation-range: contain 0% exit 100%;
+    }
+    :root:not(.theme-cartoon) .inner :is(.tool-card, .app, .card, .shots figure, section:not(.tool) > h2) {
+      animation: studio-enter ease-out backwards; animation-timeline: view(); animation-range: entry 0% entry 65%;
+    }
+    :root:not(.theme-cartoon) header::after {
+      content: ""; position: absolute; inset: auto 0 -1px; height: 2px; background: var(--ios-blue);
+      transform-origin: left; animation: read-progress linear both; animation-timeline: scroll(root);
+    }
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto }
+}

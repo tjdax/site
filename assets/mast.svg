@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 300">
+  <defs>
+    <linearGradient id="blue" x2=".78" y2="1">
+      <stop stop-color="#a5caff"/><stop offset=".52" stop-color="#4c70ff"/><stop offset="1" stop-color="#142dc9"/>
+    </linearGradient>
+    <linearGradient id="glass" x2=".8" y2="1">
+      <stop stop-color="#fff"/><stop offset=".6" stop-color="#d7e5ff"/><stop offset="1" stop-color="#8aa0ff"/>
+    </linearGradient>
+    <radialGradient id="pearl" cx=".28" cy=".22" r=".8">
+      <stop stop-color="#fff"/><stop offset=".3" stop-color="#bdd9ff"/><stop offset=".8" stop-color="#365afa"/><stop offset="1" stop-color="#1429bc"/>
+    </radialGradient>
+    <pattern id="rule" width="5" height="5" patternUnits="userSpaceOnUse">
+      <path d="M1 0v5" stroke="white" stroke-opacity=".5"/>
+    </pattern>
+    <pattern id="net" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0v24" stroke="#8298da" stroke-width=".7" fill="none"/>
+    </pattern>
+    <g id="guides" stroke="#aabade" stroke-width=".8">
+      <path d="M18 150h404M220 4v292M64 28v244m312 0V28M42 58h356M42 242h356" opacity=".45"/>
+      <path d="M59 58h10m-5-5v10m307 179h10m-5-5v10M30 150h10m-5-5v10m365-5h10m-5-5v10"/>
+    </g>
+    <path id="sheet" d="M-136-8-15-71Q0-79 15-71L136-8Q150 0 136 8L15 71Q0 79-15 71L-136 8Q-150 0-136-8Z"/>
+    <g id="pan">
+      <path d="M-59 109 0 0l59 109" stroke="#3a56dc" fill="none" stroke-width="2"/>
+      <path d="M-60 108a60 41 0 0 0 120 0Z" fill="url(#blue)"/>
+      <path d="M-60 108a60 41 0 0 0 120 0Z" fill="url(#rule)"/>
+      <ellipse rx="60" ry="9" cy="108" fill="url(#glass)" stroke="#4864de"/>
+      <circle r="7" fill="url(#pearl)"/>
+    </g>
+  </defs>
+  <g id="solutions">
+    <use href="#guides"/>
+    <g transform="translate(220 205)">
+      <use href="#sheet" y="7" fill="#1b34cf"/>
+      <use href="#sheet" fill="url(#blue)" stroke="#fff"/>
+      <use href="#sheet" y="-54" fill="url(#blue)" fill-opacity=".82" stroke="#fff"/>
+      <use href="#sheet" y="-54" fill="url(#rule)"/>
+      <use href="#sheet" y="-108" fill="url(#glass)" stroke="#7693ff"/>
+      <use href="#sheet" y="-108" fill="url(#net)"/>
+      <path d="M-76-109h34l22-16 29 32 23-16h44" fill="none" stroke="#2948e8" stroke-width="3" stroke-linejoin="round"/>
+    </g>
+  </g>
+  <g id="webapps">
+    <use href="#guides"/>
+    <g transform="translate(220 150) rotate(-8)">
+      <rect x="-145" y="-81" width="278" height="190" rx="17" fill="url(#blue)"/>
+      <rect x="-145" y="-81" width="278" height="190" rx="17" fill="url(#rule)"/>
+      <rect x="-130" y="-95" width="278" height="190" rx="17" fill="url(#glass)" stroke="#4868e9"/>
+      <rect x="-115" y="-109" width="278" height="190" rx="17" fill="white" fill-opacity=".78" stroke="#91a8f9"/>
+      <path d="M-115-73h278" stroke="#91a8f9"/>
+      <g fill="#4363f3"><circle cx="-94" cy="-90" r="4"/><circle cx="-80" cy="-90" r="4"/><circle cx="-66" cy="-90" r="4"/></g>
+      <path d="M-15-24-50 5l35 29M64-24 99 5 64 34M37-37 10 47" fill="none" stroke="url(#blue)" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g>
+  <g id="ai-governance">
+    <use href="#guides"/>
+    <ellipse cx="220" cy="258" rx="89" ry="13" fill="url(#blue)"/>
+    <ellipse cx="220" cy="253" rx="89" ry="13" fill="url(#glass)" stroke="#7693ff"/>
+    <rect x="211" y="40" width="18" height="214" rx="9" fill="url(#blue)"/>
+    <path d="M90 77Q220 35 350 77" stroke="url(#blue)" stroke-width="9" stroke-linecap="round" fill="none"/>
+    <circle cx="220" cy="55" r="22" fill="url(#pearl)"/>
+    <use href="#pan" x="90" y="77"/><use href="#pan" x="350" y="77"/>
+  </g>
+  <g id="ai-lab">
+    <use href="#guides"/>
+    <g transform="translate(220 150) rotate(-20)" stroke="#7593f5" fill="none">
+      <ellipse rx="184" ry="81"/>
+      <ellipse rx="184" ry="81" transform="rotate(60)"/>
+      <ellipse rx="184" ry="81" transform="rotate(-60)"/>
+      <circle r="106" stroke-dasharray="2 6"/>
+    </g>
+    <path d="M220 47 102 218h236Z" fill="url(#glass)" fill-opacity=".64" stroke="#4964ed" stroke-width="3"/>
+    <path d="M220 47v111l118 60M220 158l-118 60" stroke="#4964ed" fill="none" stroke-width="2"/>
+    <g fill="url(#pearl)">
+      <circle cx="220" cy="47" r="24"/><circle cx="102" cy="218" r="27"/><circle cx="338" cy="218" r="27"/>
+      <circle cx="220" cy="158" r="43"/><circle cx="47" cy="211" r="6"/><circle cx="393" cy="89" r="8"/>
+    </g>
+  </g>
+</svg>

@@ -16,7 +16,11 @@
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
 <link rel="stylesheet" href="assets/site.css">
 <link rel="stylesheet" href="assets/theme-ios.css">
+<link rel="stylesheet" href="assets/studio.css">
+<script src="assets/navigation.js" defer></script>
+<link rel="stylesheet" href="assets/home.css">
 <script src="assets/theme.js"></script>
+<script src="assets/home.js" defer></script>
 <script src="assets/meadow.js" defer></script>
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="TJDAX">
@@ -53,8 +57,9 @@
 <div class="page">
 <header>
   <div class="wrap nav">
-    <a class="logo" href="https://tjdax.github.io/site/">TJDAX</a>
-    <nav>
+    <a class="logo" href="./">TJDAX</a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="home-nav">Menu</button>
+    <nav id="home-nav" aria-label="Main">
       <a href="catcut/">CatCut</a>
       <a href="ai-governance/">AI governance</a>
       <a href="ai-lab/">AI lab</a>
@@ -69,8 +74,15 @@
 
 <main>
   <div class="wrap hero">
+    <div class="hero-copy">
     <span class="kicker">AI governance &middot; AI lab &middot; Solutions &middot; Android apps &middot; Web apps</span>
-    <h1>We solve problems.</h1>
+    <h1>We solve <span>problems<span>.</span></span></h1>
+    <p class="modern-only">We build software, research AI, and create practical tools for everyday life.</p>
+    <div class="hero-actions modern-only">
+      <a class="btn" href="#services">Explore our work <span aria-hidden="true">↓</span></a>
+      <a href="#about">About TJDAX <span aria-hidden="true">↗</span></a>
+    </div>
+    <div class="classic-only">
     <p>TJDAX is an engineering company. We solve problems with technology, and we use AI to propose better solutions.</p>
     <p>We create inventive Android apps, free web apps, and programs that make everyday life a little easier. CatCut is our free video editor for Windows. We also run AI governance as a private initiative, and our AI lab researches and invests in AI, from a wide set of reinforcement learning references toward our own language model.</p>
     <div class="hero-actions">
@@ -80,47 +92,67 @@
       <a class="btn alt" href="apps/">See our apps</a>
       <a class="btn alt" href="webapps/">Try web apps</a>
     </div>
+    </div>
+    </div>
+    <div class="hero-art modern-only" aria-hidden="true">
+      <img src="assets/home-ribbon.webp" width="1230" height="950" alt="" fetchpriority="high" draggable="false">
+    </div>
   </div>
 
   <div class="wrap">
     <section id="services">
       <h2>What we do</h2>
+      <div class="classic-only">
       <p>We deliver software systems, publish Android apps, ship free tools that run in the browser, and offer CatCut as a free Windows video editor.</p>
       <p>AI governance is a private initiative. It stands with the people who use AI, not the people who build it. With human dignity as the measure, it explains the sound use of AI, records what is actually happening, and offers proposals to society.</p>
+      </div>
       <div class="cards">
         <a class="card" href="ai-governance/">
+          <svg aria-hidden="true" viewBox="0 0 48 48"><path d="M24 9v34m-11 0h22M8 11l13-4m6 0 13 4M8 11 1 28h14zm32 0-7 17h14zM1 28a7 6 0 0 0 14 0m18 0a7 6 0 0 0 14 0"/><circle cx="24" cy="6" r="3"/></svg>
           <h3>AI governance</h3>
+          <p class="modern-only">An independent initiative for people who use AI.</p>
           <p>From the side of the people who use AI, not the people who build it. It explains sound use, records the facts, and offers proposals to society, with human dignity as the measure.</p>
           <span class="more">Read the initiative</span>
         </a>
         <a class="card" href="ai-lab/">
+          <svg aria-hidden="true" viewBox="0 0 48 48"><circle cx="24" cy="8" r="5"/><circle cx="7" cy="37" r="5"/><circle cx="41" cy="37" r="5"/><path d="M21 12 10 33m2 4h24M27 12l11 21"/></svg>
           <h3>AI lab</h3>
+          <p class="modern-only">Research in reinforcement learning and language models.</p>
           <p>Research and investment in AI. A wide set of reinforcement learning references, and a long-term plan to build our own language model.</p>
           <span class="more">Visit the AI lab</span>
         </a>
         <a class="card" href="solutions/">
+          <svg aria-hidden="true" viewBox="0 0 48 48"><path d="m24 3 21 11-21 11L3 14zM12 19l-9 5 21 11 21-11-9-5M12 29l-9 5 21 11 21-11-9-5"/></svg>
           <h3>Solutions</h3>
+          <p class="modern-only">Cloud, data, security, and custom software.</p>
           <p>Security, traffic, VPN, ETL, data, monitoring, cloud cost, websites, WeChat mini programs, API connections, and CatCut.</p>
           <span class="more">Browse all solutions</span>
         </a>
         <a class="card" href="apps/">
+          <svg aria-hidden="true" viewBox="0 0 48 48"><rect x="11" y="3" width="26" height="42" rx="4"/><path d="M21 8h6m-6 32h6"/></svg>
           <h3>Android apps</h3>
+          <p class="modern-only">Everyday tools on Google Play.</p>
           <p>Apps we design, publish on Google Play, and keep updated after release.</p>
           <span class="more">Browse all apps</span>
         </a>
         <a class="card" href="webapps/">
+          <svg aria-hidden="true" viewBox="0 0 48 48"><rect x="3" y="7" width="42" height="34" rx="4"/><path d="M3 17h42M9 12h.5m5 0h.5m5 0h.5"/></svg>
           <h3>Web apps</h3>
+          <p class="modern-only">Free tools that run in your browser.</p>
           <p>Games and tools that open in the browser. Nothing to install, and nothing is uploaded.</p>
           <span class="more">Open web apps</span>
         </a>
         <a class="card" href="catcut/">
+          <svg aria-hidden="true" viewBox="0 0 48 48"><path d="M5 20h38v20a3 3 0 0 1-3 3H8a3 3 0 0 1-3-3zM5 20l-2-9 37-8 2 9zM10 10l7 7m4-9 7 7m3-9 7 7M21 26l9 5-9 6z"/></svg>
           <h3>CatCut</h3>
+          <p class="modern-only">An open-source video editor for Windows.</p>
           <p>Free video editor for Windows. Open source, and the edit stays on your computer.</p>
           <span class="more">Read about CatCut</span>
         </a>
       </div>
     </section>
 
+    <div class="projects">
     <section id="ai-lab">
       <div class="shelf">
         <div>
@@ -128,6 +160,16 @@
           <p>We research AI and invest in developing it. Reinforcement learning references are a large part of the work. Apple, a Tetris AI model first trained by tjdax, is closed. Gomoku is still in training. The long-term aim is our own language model.</p>
           <a class="btn" href="ai-lab/">Visit the AI lab</a>
         </div>
+        <svg class="project-art modern-only" viewBox="0 0 400 360" aria-hidden="true">
+          <defs>
+            <pattern id="board" width="36" height="36" patternUnits="userSpaceOnUse" x="20"><path d="M0 36V0h36" fill="none" stroke="#8195ff"/></pattern>
+            <radialGradient id="stone" cx=".3" cy=".2" r=".8"><stop stop-color="#fff"/><stop offset="1" stop-color="#aabfff"/></radialGradient>
+          </defs>
+          <path fill="url(#board)" d="M0 0h400v360H0z"/>
+          <g fill="url(#stone)"><circle cx="128" cy="108" r="15"/><circle cx="164" cy="144" r="15"/><circle cx="200" cy="180" r="15"/><circle cx="236" cy="216" r="15"/><circle cx="128" cy="216" r="15"/></g>
+          <g fill="#111738" stroke="#728bff" stroke-width="2"><circle cx="164" cy="108" r="15"/><circle cx="200" cy="144" r="15"/><circle cx="236" cy="180" r="15"/><circle cx="164" cy="180" r="15"/><circle cx="92" cy="72" r="15"/></g>
+          <circle class="next-stone" cx="272" cy="252" r="15" fill="#647dff"/>
+        </svg>
         <div class="shelf-art" aria-hidden="true">
           <span class="s1">RL</span>
           <span class="s2">&#9679;</span>
@@ -144,6 +186,7 @@
           <p>Security, traffic, VPN, ETL, monitoring, websites, and connections we can build around them. CatCut, the free Windows video editor, is on this list too.</p>
           <a class="btn" href="solutions/">Browse all solutions</a>
         </div>
+        <div class="project-art modern-only layers" aria-hidden="true"><i></i><i></i><i></i></div>
         <div class="shelf-art" aria-hidden="true">
           <span class="s1">W</span>
           <span class="s2">&#9729;</span>
@@ -159,6 +202,10 @@
           <h2>Our apps</h2>
           <p>A growing shelf of inventive Android apps, each built to solve a real everyday problem. <a href="apps/entityradar2pro/">EntityRadar 2 Pro</a> is the newest: a paid sensor radar, sound lab, and hunt map, with no ads. <a href="apps/coredac/">CoreDAC Audio</a> plays hi-res audio on your phone or a USB DAC and shows the real output specs. <a href="apps/timeshiftfm/">TimeShift FM</a> rewinds internet radio on your phone. There is no TimeShift server.</p>
           <a class="btn" href="apps/">Browse all apps</a>
+        </div>
+        <div class="project-art modern-only phones" aria-hidden="true">
+          <img loading="lazy" src="assets/home-radar.webp" width="400" height="800" alt="">
+          <img loading="lazy" src="assets/home-audio.webp" width="400" height="800" alt="">
         </div>
         <div class="shelf-art" aria-hidden="true">
           <span class="s1">&#9733;</span>
@@ -176,6 +223,17 @@
           <p>Free games and handy tools that run right in your browser. Nothing to install, and your data never leaves your device.</p>
           <a class="btn" href="webapps/">Open web apps</a>
         </div>
+        <div class="project-art modern-only editor" aria-hidden="true">
+          <div>JSON Formatter</div>
+          <pre>{
+  "tools": [
+    "QR Code Generator",
+    "Image Editor",
+    "Sudoku"
+  ],
+  "offline": true
+}</pre>
+        </div>
         <div class="shelf-art" aria-hidden="true">
           <span class="s1">9</span>
           <span class="s2">{ }</span>
@@ -192,9 +250,10 @@
           <p>Free video editor for Windows. Cut on a timeline, mix the sound, and export AV1 or H.264 on your own PC. The source is free under the Apache License 2.0.</p>
           <a class="btn" href="catcut/">Read about CatCut</a>
         </div>
-        <img class="shelf-logo" src="catcut/logo.png" width="150" height="150" alt="CatCut logo">
+        <div class="cut-art"><img class="shelf-logo" src="catcut/logo.png" width="150" height="150" loading="lazy" alt="CatCut logo"></div>
       </div>
     </section>
+    </div>
 
     <section id="about">
       <h2>About</h2>
